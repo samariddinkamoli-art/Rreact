@@ -1,9 +1,11 @@
 import React from 'react'
+import Btn from './Components/Button'
 
 const App = () => {
   return (
     <div>
-      <h1 className='text-5xl text-teal-600 bg-amber-400 w-35 m-auto px-5 py-5'>fjijeq</h1>
+      <h1 className='w-40 h-20 text-center bg-amber-200 text-4xl m-auto text-cyan-400'>Hello</h1>
+      <Btn/>
     </div>
   )
 }
